@@ -5,21 +5,21 @@ class Mcpproxy < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/smart-mcp-proxy/mcpproxy-go/releases/download/v0.75.0/mcpproxy-0.75.0-darwin-arm64.tar.gz"
-      sha256 "cb258af4de168fbe0402805af034c24d660acc5f8831054938fb104a016418e6"
+      url "https://github.com/smart-mcp-proxy/mcpproxy-go/releases/download/v0.76.0/mcpproxy-0.76.0-darwin-arm64.tar.gz"
+      sha256 "78807edc1b4c4542f9c37c25fbfbeea0404eacb0e2f02b4420ed2033da98446d"
     else
-      url "https://github.com/smart-mcp-proxy/mcpproxy-go/releases/download/v0.75.0/mcpproxy-0.75.0-darwin-amd64.tar.gz"
-      sha256 "738b2577d461e6d2ff74a90e479f039dd141fd4ef9dd4272518ced3d05726319"
+      url "https://github.com/smart-mcp-proxy/mcpproxy-go/releases/download/v0.76.0/mcpproxy-0.76.0-darwin-amd64.tar.gz"
+      sha256 "91a8994f5f5021d9b8630ba98305c685b1ac3807fd4a72775ff1fe84c90465a9"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/smart-mcp-proxy/mcpproxy-go/releases/download/v0.75.0/mcpproxy-0.75.0-linux-arm64.tar.gz"
-      sha256 "0d1cd47622e3dee1c18702954e627638bbdd25f14f3913f2f056febee08d4ec0"
+      url "https://github.com/smart-mcp-proxy/mcpproxy-go/releases/download/v0.76.0/mcpproxy-0.76.0-linux-arm64.tar.gz"
+      sha256 "e1c085709fb3afb675ba7b9d1eff434e62057f44814921ae4d1f4e359e972f71"
     else
-      url "https://github.com/smart-mcp-proxy/mcpproxy-go/releases/download/v0.75.0/mcpproxy-0.75.0-linux-amd64.tar.gz"
-      sha256 "586d366958a87a9621e3605052f900cc05f21093ee71d433713642dd03c3fbe6"
+      url "https://github.com/smart-mcp-proxy/mcpproxy-go/releases/download/v0.76.0/mcpproxy-0.76.0-linux-amd64.tar.gz"
+      sha256 "f872424981c5e0a1b2d1e7e7447478ab4ee3726ffd8701bb12462af2ac63892e"
     end
   end
 
