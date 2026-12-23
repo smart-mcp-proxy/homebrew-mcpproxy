@@ -10,10 +10,10 @@
 # For the headless CLI only, use: brew install mcpproxy
 
 cask "mcpproxy" do
-  version "0.78.0"
+  version "0.78.1"
 
   on_arm do
-    sha256 "a7775dbb5b5688b5d415d61a2dce82aaaf0cc1bf3ea45f9913e9f99df0e20447"
+    sha256 "ede1cb6bc7d506a51c7b7473550d4bdde0d7f97af35836bf2756e0a40799e160"
 
     url "https://github.com/smart-mcp-proxy/mcpproxy-go/releases/download/v#{version}/mcpproxy-#{version}-darwin-arm64-installer.dmg"
   end
@@ -21,7 +21,7 @@ cask "mcpproxy" do
     pkg "mcpproxy-#{version}-darwin-arm64.pkg"
   end
   on_intel do
-    sha256 "8cd064f4624556d9d1e4d5d9e28febfdeda206dacbe031dc0d476e54b69cee81"
+    sha256 "8c8df4c66e17038cd25bc842bacbb5f8ebf52dd912eb36b39e33f412a4de3c3a"
 
     url "https://github.com/smart-mcp-proxy/mcpproxy-go/releases/download/v#{version}/mcpproxy-#{version}-darwin-amd64-installer.dmg"
   end
